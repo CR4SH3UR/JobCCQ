@@ -1,0 +1,88 @@
+1:"$Sreact.fragment"
+2:I[1206,["5385","static/chunks/75504863-977881e2f85bcd11.js","9664","static/chunks/9664-af80478aa73ba424.js","9046","static/chunks/9046-421583590595a7cf.js","1435","static/chunks/1435-ed284f3488f07aa6.js","3435","static/chunks/3435-9601bde508f538f9.js","2130","static/chunks/2130-72e2135a0f1bd618.js","6060","static/chunks/6060-18b6bd6c1d7685ee.js","7177","static/chunks/app/layout-c4170d42fc80b6fc.js"],"SentryBoot"]
+3:I[94,["5385","static/chunks/75504863-977881e2f85bcd11.js","9664","static/chunks/9664-af80478aa73ba424.js","9046","static/chunks/9046-421583590595a7cf.js","1435","static/chunks/1435-ed284f3488f07aa6.js","3435","static/chunks/3435-9601bde508f538f9.js","2130","static/chunks/2130-72e2135a0f1bd618.js","6060","static/chunks/6060-18b6bd6c1d7685ee.js","7177","static/chunks/app/layout-c4170d42fc80b6fc.js"],"AppShell"]
+4:I[5341,[],""]
+5:I[25,[],""]
+7:I[5104,[],"OutletBoundary"]
+9:I[7158,[],"AsyncMetadataOutlet"]
+b:I[5104,[],"ViewportBoundary"]
+d:I[5104,[],"MetadataBoundary"]
+e:"$Sreact.suspense"
+10:I[4431,[],""]
+:HL["/_next/static/css/c2a0a2b449f065cf.css","style"]
+0:{"P":null,"b":"DVFemfwk-u7lIKBfTonBL","p":"","c":["","emplois","69f5b1808d1bebb4",""],"i":false,"f":[[["",{"children":["emplois",{"children":[["id","69f5b1808d1bebb4","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/c2a0a2b449f065cf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"fr-CA","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"!function(){try{var e=localStorage.getItem(\"theme\");e||(e=matchMedia(\"(prefers-color-scheme: dark)\").matches?\"dark\":\"light\"),document.documentElement.dataset.theme=e;var l=localStorage.getItem(\"jobccq:lang\");if(l===\"en\")document.documentElement.lang=\"en-CA\"}catch(t){}}()"}}],"$undefined"]}],["$","body",null,{"className":"min-h-screen flex flex-col","children":[["$","$L2",null,{}],["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}]]}],{"children":["emplois",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["id","69f5b1808d1bebb4","d"],["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+11:I[2681,["5385","static/chunks/75504863-977881e2f85bcd11.js","9664","static/chunks/9664-af80478aa73ba424.js","9046","static/chunks/9046-421583590595a7cf.js","1435","static/chunks/1435-ed284f3488f07aa6.js","3435","static/chunks/3435-9601bde508f538f9.js","2799","static/chunks/2799-da6ef85c82f8d2cb.js","7410","static/chunks/7410-4278027ce4376811.js","7310","static/chunks/7310-bcfce7710fb79351.js","2681","static/chunks/2681-8b2fc68a69f7aa38.js","3520","static/chunks/app/emplois/%5Bid%5D/page-263dd78dc5013b7a.js"],"JobDetailView"]
+12:Te57,Tu aimes bouger, travailler en plein air et relever des défis avec une équipe dynamique? Tu cherches un emploi d’hiver où l’entraide, le plaisir au travail et la reconnaissance font partie du quotidien?
+
+Chez Signé Garneau, on cherche des collègues motivés pour donner un coup de pelle… et de souffleur!
+
+Tu contribueras à faciliter le quotidien de nos clients résidentiels et commerciaux en leur offrant des accès sécuritaires tout au long de l’hiver.
+
+❄️ Un emploi au rythme de Dame Nature!
+
+La neige ne choisit ni son heure ni sa journée pour tomber! Que ce soit de jour, de nuit, la fin de semaine ou les jours fériés, notre équipe se mobilise pour assurer la sécurité et la satisfaction de nos clients.
+
+Nous recherchons donc des personnes fiables, engagées et disponibles en tout temps lorsque les conditions météorologiques nécessitent des opérations de déneigement.
+
+Tu n’as pas peur du froid, tu aimes les défis et tu es prêt à répondre présent lorsque la neige s’invite? Ce poste est pour toi!
+
+Ton rôle chez nous
+
+Déneiger les trottoirs, les entrées et les accès de façon sécuritaire et efficace.
+
+Effectuer les travaux à l’aide de pelles et de petits souffleurs.
+
+Collaborer avec tes collègues pour assurer le bon déroulement des opérations.
+
+Porter attention aux détails et respecter les propriétés de nos clients.
+
+Contribuer à offrir un service de qualité dont toute l’équipe peut être fière.
+
+Ce que nous t’offrons :
+
+🎯 Une prime d’assiduité – Parce que ta présence, ta disponibilité et ta fiabilité méritent d’être récompensées!
+
+🎁 Des tirages de cartes-cadeaux en fin de saison – Une façon supplémentaire de reconnaître ton engagement et ton travail tout au long de l’hiver.
+
+💪 Un travail qui te garde en forme – Bouge, travaille en plein air et oublie la routine!
+
+🤝 Un employeur humain et une ambiance familiale – Chez nous, l’entraide et le plaisir au travail font partie de notre ADN!
+
+🌿 Une possibilité de travailler à l’année – Poursuis l’aventure avec nos équipes de tonte de gazon, d’entretien ou d’aménagement paysager.
+
+🛍️ Des rabais avantageux dans nos magasins.
+
+🎉 Des événements sociaux – Parce qu’on aime aussi partager de bons moments en dehors du travail!
+
+☕ Du café gratuit – Pour bien commencer ta journée… ou ta nuit!
+
+Le profil que nous recherchons :
+
+✔️ Tu es en bonne forme physique et tu aimes travailler à l’extérieur.
+
+✔️ Tu es une personne fiable, ponctuelle et responsable.
+
+✔️ Tu as le souci du travail bien fait et le sens du détail.
+
+✔️ Tu es disponible en tout temps pour les opérations de déneigement, autant de jour que de nuit, les fins de semaine et les jours fériés.
+
+✔️ Tu es flexible et capable de t’adapter à un horaire dicté par les conditions météorologiques.
+
+✔️ Tu aimes travailler en équipe et donner un coup de main à tes collègues.
+
+✔️ Tu gardes une attitude positive, même lorsque Dame Nature nous en fait voir de toutes les couleurs!
+
+❄️ Quand la neige tombe, on répond présent!
+
+Chez Signé Garneau, chaque coup de pelle compte! C’est grâce à une équipe motivée, fiable et soudée que nous pouvons offrir un service de qualité à nos clients, hiver après hiver.
+
+Une prime d’assiduité, des tirages de fin de saison, une ambiance familiale et la possibilité de travailler à l’année : voilà plusieurs bonnes raisons de passer l’hiver avec nous!
+
+Prêt à enfiler tes bottes et à relever le défi?
+
+👉 Postule dès maintenant et joins-toi à la grande famille Signé Garneau! ❄️💪6:["$","$L11",null,{"id":"69f5b1808d1bebb4","initialJob":{"id":"69f5b1808d1bebb4","sourceId":"signegarneau-com","url":"https://signegarneau.com/emploi/deneigementmanuel/","title":"Manoeuvre en déneigement manuel (pelleteur/pelleteuse) – Victoriaville","company":"Signé Garneau Paysagiste Inc.","regionId":"centre-du-quebec","currency":"CAD","description":"$12","tags":[],"languages":[],"postedAt":"2025-11-21T16:59:00.000Z","scrapedAt":"2026-09-14T16:26:04.972Z","linkStatus":"ok"}}]
+c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0b1120"}]]
+8:null
+13:I[6505,[],"IconMark"]
+a:{"metadata":[["$","title","0",{"children":"Manoeuvre en déneigement manuel (pelleteur/pelleteuse) – Victoriaville — Signé Garneau Paysagiste Inc. (Centre-du-Québec) | JobCCQc"}],["$","meta","1",{"name":"description","content":"Tu aimes bouger, travailler en plein air et relever des défis avec une équipe dynamique? Tu cherches un emploi d’hiver où l’entraide, le plaisir au travail"}],["$","link","2",{"rel":"canonical","href":"https://jobccqc.ca/emplois/69f5b1808d1bebb4/"}],["$","meta","3",{"name":"format-detection","content":"telephone=no"}],["$","meta","4",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","5",{"name":"apple-mobile-web-app-title","content":"JobCCQc"}],["$","meta","6",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","meta","7",{"property":"og:title","content":"Manoeuvre en déneigement manuel (pelleteur/pelleteuse) – Victoriaville — Signé Garneau Paysagiste Inc. (Centre-du-Québec) | JobCCQc"}],["$","meta","8",{"property":"og:description","content":"Tu aimes bouger, travailler en plein air et relever des défis avec une équipe dynamique? Tu cherches un emploi d’hiver où l’entraide, le plaisir au travail"}],["$","meta","9",{"property":"og:url","content":"https://jobccqc.ca/emplois/69f5b1808d1bebb4/"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary"}],["$","meta","12",{"name":"twitter:title","content":"Manoeuvre en déneigement manuel (pelleteur/pelleteuse) – Victoriaville — Signé Garneau Paysagiste Inc. (Centre-du-Québec) | JobCCQc"}],["$","meta","13",{"name":"twitter:description","content":"Tu aimes bouger, travailler en plein air et relever des défis avec une équipe dynamique? Tu cherches un emploi d’hiver où l’entraide, le plaisir au travail"}],["$","link","14",{"rel":"icon","href":"/icon.svg?f69bf06df7d0d84d","type":"image/svg+xml","sizes":"any"}],["$","$L13","15",{}]],"error":null,"digest":"$undefined"}
+f:"$a:metadata"
