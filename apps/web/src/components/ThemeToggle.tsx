@@ -4,6 +4,8 @@ import { useEffect, useState } from "react";
 
 type Theme = "light" | "dark";
 
+const THEME_EVENT = "jobccq:theme";
+
 /** Applique le thème au <html> et le mémorise. */
 function apply(theme: Theme) {
   document.documentElement.dataset.theme = theme;
@@ -12,6 +14,10 @@ function apply(theme: Theme) {
   } catch {
     /* stockage indisponible : le thème reste appliqué pour la session */
   }
+  window.dispatchEvent(new CustomEvent<Theme>(THEME_EVENT, { detail: theme }));
+  document
+    .querySelector('meta[name="theme-color"]:not([media])')
+    ?.setAttribute("content", theme === "dark" ? "#0b1120" : "#ffffff");
 }
 
 export function ThemeToggle() {
@@ -23,6 +29,29 @@ export function ThemeToggle() {
     const current = (document.documentElement.dataset.theme as Theme) || "light";
     setTheme(current);
     setMounted(true);
+
+    const onTheme = (event: Event) => {
+      const next = (event as CustomEvent<Theme>).detail;
+      if (next === "light" || next === "dark") setTheme(next);
+    };
+    const onStorage = (event: StorageEvent) => {
+      if (event.key !== "theme") return;
+      const next = event.newValue as Theme;
+      if (next === "light" || next === "dark") {
+        document.documentElement.dataset.theme = next;
+        setTheme(next);
+        document
+          .querySelector('meta[name="theme-color"]:not([media])')
+          ?.setAttribute("content", next === "dark" ? "#0b1120" : "#ffffff");
+      }
+    };
+
+    window.addEventListener(THEME_EVENT, onTheme);
+    window.addEventListener("storage", onStorage);
+    return () => {
+      window.removeEventListener(THEME_EVENT, onTheme);
+      window.removeEventListener("storage", onStorage);
+    };
   }, []);
 
   const toggle = () => {
@@ -37,8 +66,9 @@ export function ThemeToggle() {
       type="button"
       onClick={toggle}
       aria-label={isDark ? "Passer au thème clair" : "Passer au thème sombre"}
+      aria-pressed={isDark}
       title={isDark ? "Thème clair" : "Thème sombre"}
-      className="grid h-9 w-9 place-items-center rounded-lg text-slate-600 transition-colors hover:bg-slate-100 hover:text-slate-900"
+      className="grid h-9 w-9 place-items-center rounded-lg text-slate-600 transition-colors hover:bg-slate-100 hover:text-slate-900 dark:text-slate-200 dark:hover:bg-slate-800 dark:hover:text-white"
     >
       {/* Avant le montage, on évite un mismatch d'hydratation en rendant neutre. */}
       {mounted && isDark ? (

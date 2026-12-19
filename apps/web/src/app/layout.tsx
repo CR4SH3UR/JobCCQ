@@ -40,13 +40,14 @@ export const viewport: Viewport = {
   initialScale: 1,
   viewportFit: "cover",
   themeColor: [
+    { color: "#ffffff" },
     { media: "(prefers-color-scheme: light)", color: "#ffffff" },
     { media: "(prefers-color-scheme: dark)", color: "#0b1120" },
   ],
 };
 
 // Applique le thème avant le premier rendu (évite le flash clair→sombre).
-const THEME_SCRIPT = `!function(){try{var e=localStorage.getItem("theme");e||(e=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"),document.documentElement.dataset.theme=e;var l=localStorage.getItem("jobccq:lang");if(l==="en")document.documentElement.lang="en-CA"}catch(t){}}()`;
+const THEME_SCRIPT = `!function(){try{var e=localStorage.getItem("theme");e||(e=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"),document.documentElement.dataset.theme=e;var m=document.querySelector('meta[name="theme-color"]:not([media])');if(m)m.setAttribute("content",e==="dark"?"#0b1120":"#ffffff");var l=localStorage.getItem("jobccq:lang");if(l==="en")document.documentElement.lang="en-CA"}catch(t){}}()`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
