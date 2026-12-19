@@ -22,6 +22,7 @@ test("normalise les thèmes valides", () => {
   assert.ok(parsed);
   assert.equal(parsed.id, "nuit");
   assert.equal(parsed.colors.background, "#000000");
+  assert.equal(readThemeConfig({ themes: [{ ...theme, mode: "ios-glass" }] }).themes[0]?.mode, "ios-glass");
 });
 
 test("refuse les identifiants en double et les couleurs invalides", () => {

@@ -14,7 +14,7 @@ import {
 
 const TOKEN_KEY = "admin:ghtoken";
 const FILE_PATH = "apps/web/src/data/themes.json";
-const BUILTIN_IDS = new Set(["light", "dark", "amoled"]);
+const BUILTIN_IDS = new Set(["light", "dark", "amoled", "ios-glass"]);
 const GH_HEADERS = (token: string) => ({
   Authorization: `Bearer ${token}`,
   Accept: "application/vnd.github+json",
@@ -272,6 +272,7 @@ export function AdminThemes() {
                     <option value="light">Clair</option>
                     <option value="dark">Sombre</option>
                     <option value="amoled">AMOLED (noir pur)</option>
+                    <option value="ios-glass">iOS Glass (verre dépoli)</option>
                   </select>
                 </Field>
               </div>
@@ -301,7 +302,17 @@ export function AdminThemes() {
                   <p className="mt-1 text-sm" style={{ color: selected.colors.muted }}>Un aperçu des couleurs choisies.</p>
                   <span className="mt-3 inline-block rounded-lg px-3 py-1.5 text-sm font-semibold text-white" style={{ background: selected.colors.accent }}>Bouton d’action</span>
                 </div>
-                <div className="border-t p-3" style={{ background: selected.colors.surface, borderColor: selected.colors.border }}>
+                <div
+                  className="border-t p-3"
+                  style={{
+                    background:
+                      selected.mode === "ios-glass"
+                        ? `color-mix(in srgb, ${selected.colors.surface} 76%, transparent)`
+                        : selected.colors.surface,
+                    borderColor: selected.colors.border,
+                    backdropFilter: selected.mode === "ios-glass" ? "blur(16px) saturate(1.5)" : undefined,
+                  }}
+                >
                   Surface de carte
                 </div>
               </div>

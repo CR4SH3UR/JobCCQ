@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useId, useState } from "react";
 import { adminAllowlistConfigured, isAdminEmail, useAuth } from "@/lib/auth";
 import { cn } from "@/lib/format";
-import { ThemeToggle } from "./ThemeToggle";
+import { ThemeSelector } from "./ThemeToggle";
 import { LangToggle } from "./LangToggle";
 import { AuthButton } from "./AuthButton";
 import { UI, useUiLang } from "@/lib/i18n";
@@ -170,7 +170,7 @@ export function Header() {
               </Link>
             )}
             <LangToggle />
-            <ThemeToggle />
+            <ThemeSelector />
             <AuthButton />
           </nav>
 
@@ -317,7 +317,7 @@ export function Header() {
               <span className="text-sm font-medium text-slate-600">Préférences</span>
               <div className="flex items-center gap-2">
                 <LangToggle />
-                <ThemeToggle />
+                <ThemeSelector />
                 <AuthButton />
               </div>
             </div>

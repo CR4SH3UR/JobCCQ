@@ -442,3 +442,34 @@ body {
 [data-theme-mode="amoled"] .admin-console .bg-slate-950 {
   background-color: #000;
 }
+
+/* iOS Glass : surfaces translucides et flou d'arrière-plan. */
+[data-theme-mode="ios-glass"] .bg-white {
+  background-color: var(--surface);
+}
+[data-theme-mode="ios-glass"] .bg-white\/70 {
+  background-color: color-mix(in srgb, var(--surface) 72%, transparent);
+}
+[data-theme-mode="ios-glass"] .bg-white\/80 {
+  background-color: color-mix(in srgb, var(--surface) 80%, transparent);
+}
+[data-theme-mode="ios-glass"] .bg-white\/90 {
+  background-color: color-mix(in srgb, var(--surface) 88%, transparent);
+}
+[data-theme-mode="ios-glass"] .bg-white\/95 {
+  background-color: color-mix(in srgb, var(--surface) 95%, transparent);
+}
+[data-theme-mode="ios-glass"] .card,
+[data-theme-mode="ios-glass"] header.sticky,
+[data-theme-mode="ios-glass"] .bg-white\/70,
+[data-theme-mode="ios-glass"] .bg-white\/80,
+[data-theme-mode="ios-glass"] .bg-white\/90,
+[data-theme-mode="ios-glass"] .bg-white\/95 {
+  -webkit-backdrop-filter: blur(20px) saturate(1.6);
+  backdrop-filter: blur(20px) saturate(1.6);
+  border-color: color-mix(in srgb, var(--color-slate-200) 72%, transparent);
+}
+[data-theme-mode="ios-glass"] .card,
+[data-theme-mode="ios-glass"] header.sticky {
+  box-shadow: 0 12px 36px rgb(52 74 112 / 0.1);
+}

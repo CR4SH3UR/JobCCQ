@@ -92,8 +92,8 @@ export function applyTheme(id: string): void {
 function applyThemeDefinition(theme: ThemeDefinition): void {
   const root = document.documentElement;
   root.dataset.themeId = theme.id;
-  root.dataset.theme = theme.mode === "light" ? "light" : "dark";
-  if (theme.mode === "amoled") root.dataset.themeMode = "amoled";
+  root.dataset.theme = theme.mode === "dark" || theme.mode === "amoled" ? "dark" : "light";
+  if (theme.mode === "amoled" || theme.mode === "ios-glass") root.dataset.themeMode = theme.mode;
   else delete root.dataset.themeMode;
   root.style.setProperty("--color-slate-50", theme.colors.background);
   root.style.setProperty("--color-slate-100", theme.colors.surface);
@@ -108,10 +108,15 @@ function applyThemeDefinition(theme: ThemeDefinition): void {
   root.style.setProperty("--color-brand-500", theme.colors.accent);
   root.style.setProperty("--color-brand-600", theme.colors.accent);
   root.style.setProperty("--color-brand-700", theme.colors.accent);
-  root.style.setProperty("--surface", theme.colors.surface);
+  root.style.setProperty(
+    "--surface",
+    theme.mode === "ios-glass"
+      ? `color-mix(in srgb, ${theme.colors.surface} 76%, transparent)`
+      : theme.colors.surface,
+  );
   document
     .querySelector('meta[name="theme-color"]')
-    ?.setAttribute("content", theme.mode === "amoled" ? "#000000" : theme.mode === "dark" ? theme.colors.background : "#ffffff");
+    ?.setAttribute("content", theme.mode === "amoled" ? "#000000" : theme.colors.background);
 }
 
 export function themesRawUrl(): string {
