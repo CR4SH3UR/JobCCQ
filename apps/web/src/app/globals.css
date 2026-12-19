@@ -416,3 +416,29 @@ body {
 .admin-console .bg-green-50 { background-color: #dcfce7; }
 .admin-console .bg-amber-50 { background-color: #fef3c7; }
 .admin-console .bg-red-50 { background-color: #fee2e2; }
+
+/* Le thème AMOLED réutilise les règles sombres avec des surfaces noires. */
+[data-theme-mode="amoled"] {
+  --color-slate-50: #000;
+  --color-slate-100: #080808;
+  --color-slate-200: #1c1c1c;
+  --color-slate-300: #303030;
+  --surface: #000;
+}
+[data-theme-mode="amoled"] .dark\:bg-slate-700,
+[data-theme-mode="amoled"] .dark\:hover\:bg-slate-700:hover,
+[data-theme-mode="amoled"] .dark\:bg-slate-800,
+[data-theme-mode="amoled"] .dark\:hover\:bg-slate-800:hover,
+[data-theme-mode="amoled"] .dark\:bg-slate-900 {
+  background-color: #000;
+}
+[data-theme-mode="amoled"] .dark\:bg-slate-800\/60 {
+  background-color: rgb(0 0 0 / 0.6);
+}
+[data-theme-mode="amoled"] .admin-console .bg-slate-50,
+[data-theme-mode="amoled"] .admin-console .bg-slate-900,
+[data-theme-mode="amoled"] .admin-console .bg-slate-100,
+[data-theme-mode="amoled"] .admin-console .bg-slate-800,
+[data-theme-mode="amoled"] .admin-console .bg-slate-950 {
+  background-color: #000;
+}

@@ -39,15 +39,11 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
-  themeColor: [
-    { color: "#ffffff" },
-    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
-    { media: "(prefers-color-scheme: dark)", color: "#0b1120" },
-  ],
+  themeColor: [{ color: "#ffffff" }],
 };
 
 // Applique le thème avant le premier rendu (évite le flash clair→sombre).
-const THEME_SCRIPT = `!function(){try{var e=localStorage.getItem("theme");e||(e=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"),document.documentElement.dataset.theme=e;var m=document.querySelector('meta[name="theme-color"]:not([media])');if(m)m.setAttribute("content",e==="dark"?"#0b1120":"#ffffff");var l=localStorage.getItem("jobccq:lang");if(l==="en")document.documentElement.lang="en-CA"}catch(t){}}()`;
+const THEME_SCRIPT = `!function(){try{var s=localStorage.getItem("theme"),e=s==="light"||s==="dark"||s==="amoled"?s:matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light",r=document.documentElement;r.dataset.theme=e==="amoled"?"dark":e;if(e==="amoled")r.dataset.themeMode="amoled";else delete r.dataset.themeMode;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",e==="amoled"?"#000000":e==="dark"?"#0b1120":"#ffffff");var l=localStorage.getItem("jobccq:lang");if(l==="en")r.lang="en-CA"}catch(t){}}()`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
