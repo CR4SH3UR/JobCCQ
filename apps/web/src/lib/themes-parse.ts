@@ -1,6 +1,6 @@
 /** Configuration des thèmes, partagée entre le site et le panneau admin. */
 
-export type ThemeMode = "light" | "dark" | "amoled";
+export type ThemeMode = "light" | "dark" | "amoled" | "ios-glass";
 
 export interface ThemeColors {
   background: string;
@@ -47,7 +47,7 @@ export function readThemeConfig(raw: unknown): ThemeConfig {
     if (ids.has(id)) throw new Error(`L’identifiant « ${id} » est utilisé plus d’une fois.`);
     ids.add(id);
     if (!name || name.length > 32) throw new Error(`Le nom du thème « ${id} » doit contenir de 1 à 32 caractères.`);
-    if (theme.mode !== "light" && theme.mode !== "dark" && theme.mode !== "amoled") {
+    if (theme.mode !== "light" && theme.mode !== "dark" && theme.mode !== "amoled" && theme.mode !== "ios-glass") {
       throw new Error(`Le mode du thème « ${name} » est invalide.`);
     }
     if (!theme.colors || typeof theme.colors !== "object") {

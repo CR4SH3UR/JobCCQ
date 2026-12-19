@@ -38,6 +38,19 @@
         "muted": "#9aa7bb",
         "accent": "#3563f6"
       }
+    },
+    {
+      "id": "ios-glass",
+      "name": "iOS Glass",
+      "mode": "ios-glass",
+      "colors": {
+        "background": "#edf3fb",
+        "surface": "#ffffff",
+        "border": "#d8e2f0",
+        "text": "#17243a",
+        "muted": "#66758d",
+        "accent": "#526ee5"
+      }
     }
   ]
 }
