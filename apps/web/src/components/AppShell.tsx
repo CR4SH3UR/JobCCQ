@@ -11,6 +11,7 @@ import { OfflineBanner } from "./OfflineBanner";
 import { MobileNav } from "./MobileNav";
 import { hydrateSponsors } from "@/lib/sponsors-live";
 import { hydrateBanner } from "@/lib/banner-live";
+import { hydrateThemes } from "@/lib/themes";
 
 /**
  * Chrome du site. Le widget `/embed/…` (iframe chez un employeur) n'affiche
@@ -25,6 +26,9 @@ export function AppShell({ children }: { children: ReactNode }) {
   useEffect(() => {
     void hydrateSponsors();
     void hydrateBanner();
+    void hydrateThemes().catch((error: unknown) => {
+      console.error("Chargement de la configuration de thèmes impossible.", error);
+    });
   }, []);
 
   if (embed) {
