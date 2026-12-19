@@ -10,6 +10,7 @@ import { AdminJobs } from "@/components/AdminJobs";
 import { AdminReports } from "@/components/AdminReports";
 import { AdminEmployerSpace } from "@/components/AdminEmployerSpace";
 import { AdminBanner } from "@/components/AdminBanner";
+import { AdminThemes } from "@/components/AdminThemes";
 
 type AdminModuleKey =
   | "overview"
@@ -20,6 +21,7 @@ type AdminModuleKey =
   | "employers"
   | "sponsors"
   | "banner"
+  | "themes"
   | "regions";
 
 const MODULES: Array<{
@@ -77,6 +79,12 @@ const MODULES: Array<{
     action: "Gérer",
   },
   {
+    key: "themes",
+    title: "Thèmes",
+    description: "Modifier les palettes et ajouter des thèmes pour le site.",
+    action: "Gérer",
+  },
+  {
     key: "regions",
     title: "Régions & municipalités",
     description: "Associer une ville à sa région administrative.",
@@ -95,7 +103,7 @@ export function AdminModules() {
           Centre de contrôle JobCCQc
         </h1>
         <p className="mt-1 max-w-2xl text-sm text-slate-600 dark:text-slate-300">
-          Modules : tableau de bord, comptes, sources, offres, signalements, employeurs, commandites, bandeau et régions.
+          Modules : tableau de bord, comptes, sources, offres, signalements, employeurs, commandites, bandeau, thèmes et régions.
         </p>
       </header>
 
@@ -130,6 +138,7 @@ export function AdminModules() {
         <AdminSponsors />
       </div>
       {active === "banner" ? <AdminBanner /> : null}
+      {active === "themes" ? <AdminThemes /> : null}
       {active === "regions" ? <AdminRegions /> : null}
     </div>
   );
