@@ -1,0 +1,105 @@
+1:"$Sreact.fragment"
+3:I[1206,["5385","static/chunks/75504863-977881e2f85bcd11.js","9664","static/chunks/9664-af80478aa73ba424.js","9046","static/chunks/9046-421583590595a7cf.js","1435","static/chunks/1435-ed284f3488f07aa6.js","3435","static/chunks/3435-c47f6807a41a5611.js","2130","static/chunks/2130-72e2135a0f1bd618.js","6555","static/chunks/6555-0be7b1181771a0f3.js","7177","static/chunks/app/layout-5350312795acc579.js"],"SentryBoot"]
+4:I[94,["5385","static/chunks/75504863-977881e2f85bcd11.js","9664","static/chunks/9664-af80478aa73ba424.js","9046","static/chunks/9046-421583590595a7cf.js","1435","static/chunks/1435-ed284f3488f07aa6.js","3435","static/chunks/3435-c47f6807a41a5611.js","2130","static/chunks/2130-72e2135a0f1bd618.js","6555","static/chunks/6555-0be7b1181771a0f3.js","7177","static/chunks/app/layout-5350312795acc579.js"],"AppShell"]
+5:I[5341,[],""]
+6:I[25,[],""]
+a:I[4431,[],""]
+:HL["/_next/static/css/1c6c2f5e3443f892.css","style"]
+2:T6b3,!function(){try{var r=document.documentElement,s=localStorage.getItem("theme"),c=JSON.parse(localStorage.getItem("jobccq:themes-cache")||"null"),t=c&&Array.isArray(c.themes)?c.themes.find(function(x){return x.id===s}):null;if(!t&&s==="amoled")t={id:"amoled",mode:"amoled",colors:{background:"#000000",surface:"#000000",border:"#1c1c1c",text:"#f6f8fb",muted:"#9aa7bb",accent:"#3563f6"}};if(!t&&s==="dark")t={id:"dark",mode:"dark",colors:{background:"#0b1120",surface:"#131c2e",border:"#263449",text:"#f6f8fb",muted:"#9aa7bb",accent:"#3563f6"}};if(t){r.dataset.themeId=t.id;r.dataset.theme=t.mode==="light"?"light":"dark";if(t.mode==="amoled")r.dataset.themeMode="amoled";else delete r.dataset.themeMode;var p=t.colors||{};r.style.setProperty("--color-slate-50",p.background);r.style.setProperty("--color-slate-100",p.surface);r.style.setProperty("--color-slate-200",p.border);r.style.setProperty("--color-slate-300",p.border);r.style.setProperty("--color-slate-400",p.muted);r.style.setProperty("--color-slate-500",p.muted);r.style.setProperty("--color-slate-600",p.muted);r.style.setProperty("--color-slate-700",p.text);r.style.setProperty("--color-slate-800",p.text);r.style.setProperty("--color-slate-900",p.text);r.style.setProperty("--color-brand-500",p.accent);r.style.setProperty("--color-brand-600",p.accent);r.style.setProperty("--color-brand-700",p.accent);r.style.setProperty("--surface",p.surface);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t.mode==="amoled"?"#000000":p.background)}else{var e=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";r.dataset.theme=e}var l=localStorage.getItem("jobccq:lang");if(l==="en")r.lang="en-CA"}catch(t){}}()0:{"P":null,"b":"Yg3AiQsMoMU1-5cPzA2yw","p":"","c":["","emplois","af60be4c4f760481",""],"i":false,"f":[[["",{"children":["emplois",{"children":[["id","af60be4c4f760481","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/1c6c2f5e3443f892.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"fr-CA","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$undefined"]}],["$","body",null,{"className":"min-h-screen flex flex-col","children":[["$","$L3",null,{}],["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}]]}],{"children":["emplois",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["id","af60be4c4f760481","d"],"$L7",{"children":["__PAGE__","$L8",{},null,false]},null,false]},null,false]},null,false],"$L9",false]],"m":"$undefined","G":["$a",[]],"s":false,"S":true}
+c:I[5104,[],"OutletBoundary"]
+e:I[7158,[],"AsyncMetadataOutlet"]
+10:I[5104,[],"ViewportBoundary"]
+12:I[5104,[],"MetadataBoundary"]
+13:"$Sreact.suspense"
+7:["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+8:["$","$1","c",{"children":["$Lb",null,["$","$Lc",null,{"children":["$Ld",["$","$Le",null,{"promise":"$@f"}]]}]]}]
+9:["$","$1","h",{"children":[null,[["$","$L10",null,{"children":"$L11"}],null],["$","$L12",null,{"children":["$","div",null,{"hidden":true,"children":["$","$13",null,{"fallback":null,"children":"$L14"}]}]}]]}]
+15:I[2681,["5385","static/chunks/75504863-977881e2f85bcd11.js","9664","static/chunks/9664-af80478aa73ba424.js","9046","static/chunks/9046-421583590595a7cf.js","1435","static/chunks/1435-ed284f3488f07aa6.js","3435","static/chunks/3435-c47f6807a41a5611.js","2799","static/chunks/2799-da6ef85c82f8d2cb.js","7410","static/chunks/7410-4278027ce4376811.js","7310","static/chunks/7310-bcfce7710fb79351.js","2681","static/chunks/2681-8b2fc68a69f7aa38.js","3520","static/chunks/app/emplois/%5Bid%5D/page-263dd78dc5013b7a.js"],"JobDetailView"]
+16:T1020,Ce que l’on t’offre
+
+Salaire concurrentiel à partir de 29$ (et +) selon l’expérience;
+
+Assurances collectives;
+
+REER collectifs avec contribution de l’employeur;
+
+Vacances disponibles à l’entrée en poste (3 semaines);
+
+Développement professionnel : formation et opportunités d’avancement;
+
+Horaire : lundi au vendredi, 40h/semaine;
+
+Lieu : bureau administratif de Val-d’Or, Abitibi-Témiscamingue.
+
+Rejoignez une équipe de terrain passionnée!
+
+Chez Groupe Altan, nous repoussons les limites de l’ingénierie avec des projets ambitieux et innovants. Spécialisés dans les secteurs de l’industrie lourde, minière, alimentaire et du levage, nous offrons une gamme de solutions clés en main à nos clients. Nous nous démarquons par notre approche d’ingénierie terrain, notre savoir-faire, notre dévouement et notre professionnalisme, qui font de nous des acteurs incontournables pour répondre aux besoins industriels de nos clients.
+
+Si vous souhaitez évoluer dans un environnement stimulant, où votre expertise fait une réelle différence, cette opportunité est pour vous!
+
+Description du poste :
+
+Sous la supervision du contrôleur financier, le ou la technicien(ne) comptable supporte et dirige les activités liées aux cycles comptables, à l’entrée de données et la facturation. Pour assumer ce rôle, vous travaillerez en collaboration avec le corps administratif et les chargées de projet en fournissant un soutien technique de qualité et confidentiel.
+
+Principales responsabilités :
+
+Effectuer l’entrée de données (factures, chèques) et les conciliations bancaires;
+
+Exécuter et vérifier le processus de paiement pour les multiples fournisseurs;
+
+Effectuer des entrées comptables et écritures de régularisation;
+
+Traiter le cycle de paie hebdomadaire, remise DAS et la facture d’assurance groupe;
+
+Monitorer les vacances des employés et autres absences autorisées, pour assurer une bonne gestion des avantages pendant des périodes de congé; mettre en œuvre tout changement en assurance collective;
+
+Répondre aux questions que les employés pourraient avoir sur leurs paiements et participer à leur résolution au besoin;
+
+Contribuer au processus de la fin de mois;
+
+Contribuer à la vérification de la facturation, la gestion des RMAs et autres;
+
+Effectuer des tâches en relève lors d’absences ou de vacances (comptes payables/recevables, support à la réception, etc.) et autres tâches connexes;
+
+Effectuer des tâches administratives générales.
+
+Formation, compétences et expérience :
+
+DEC, Baccalauréat ou formation équivalente en comptabilité (Les formations en cours seront considérés);
+
+Entre 2–10 ans d’expérience pertinente dans une compagnie manufacturière ou dans l’industrie de la construction;
+
+Connaissance approfondie des normes du travail et des meilleures pratiques en matière de ressources humaines;
+
+Connaissance de Sage50 (un atout);
+
+Connaissance de l’interface EmployeurD (un atout);
+
+Connaissance démontrée de la suite Microsoft Office;
+
+Bilingue (un atout).
+
+Un défi au sein de notre équipe vous intéresse? Envoyez votre CV à notre équipe au rhgroupealtan@groupealtan.com.
+
+Nous vous remercions de l’intérêt que vous nous portez. Seules les candidatures retenues seront contactées.
+
+Le masculin est utilisé afin d’alléger le texte.
+
+@media screen and (max-width: 1023px) {.thegem-vc-text.thegem-custom-6b2d45a3f1afb9066{display: block!important;}}@media screen and (max-width: 767px) {.thegem-vc-text.thegem-custom-6b2d45a3f1afb9066{display: block!important;}}@media screen and (max-width: 1023px) {.thegem-vc-text.thegem-custom-6b2d45a3f1afb9066{position: relative !important;}}@media screen and (max-width: 767px) {.thegem-vc-text.thegem-custom-6b2d45a3f1afb9066{position: relative !important;}}
+
+Ce que l’on t’offre
+
+Salaire concurrentiel à partir de 29$ (et +) selon l’expérience;
+
+Assurances collectives;
+
+REER collectifs avec contribution de l’employeur;
+
+Vacances disponibles à l’entrée en poste (3 semaines);
+
+Développement professionnel : formation et opportunités…b:["$","$L15",null,{"id":"af60be4c4f760481","initialJob":{"id":"af60be4c4f760481","sourceId":"groupealtan-com","url":"https://groupealtan.com/emplois/technicien-comptable/","title":"Technicien(ne) comptable 5-2 Val-d'Or","company":"Groupe ALTAN Construction inc.","regionId":"abitibi-temiscamingue","city":"bureau administratif de Val-d","categoryId":"finance","salaryMin":29,"salaryMax":29,"salaryPeriod":"heure","currency":"CAD","description":"$16","tags":[],"languages":["bilingue"],"postedAt":"2026-08-27T17:37:39.000Z","scrapedAt":"2026-12-17T15:49:18.984Z","linkStatus":"ok"}}]
+11:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]
+d:null
+17:I[6505,[],"IconMark"]
+f:{"metadata":[["$","title","0",{"children":"Technicien(ne) comptable 5-2 Val-d'Or — Groupe ALTAN Construction inc. (Abitibi-Témiscamingue) | JobCCQc"}],["$","meta","1",{"name":"description","content":"Ce que l’on t’offre\n\nSalaire concurrentiel à partir de 29$ (et +) selon l’expérience;\n\nAssurances collectives;\n\nREER collectifs avec contribution de l’empl"}],["$","link","2",{"rel":"canonical","href":"https://jobccqc.ca/emplois/af60be4c4f760481/"}],["$","meta","3",{"name":"format-detection","content":"telephone=no"}],["$","meta","4",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","5",{"name":"apple-mobile-web-app-title","content":"JobCCQc"}],["$","meta","6",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","meta","7",{"property":"og:title","content":"Technicien(ne) comptable 5-2 Val-d'Or — Groupe ALTAN Construction inc. (Abitibi-Témiscamingue) | JobCCQc"}],["$","meta","8",{"property":"og:description","content":"Ce que l’on t’offre\n\nSalaire concurrentiel à partir de 29$ (et +) selon l’expérience;\n\nAssurances collectives;\n\nREER collectifs avec contribution de l’empl"}],["$","meta","9",{"property":"og:url","content":"https://jobccqc.ca/emplois/af60be4c4f760481/"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary"}],["$","meta","12",{"name":"twitter:title","content":"Technicien(ne) comptable 5-2 Val-d'Or — Groupe ALTAN Construction inc. (Abitibi-Témiscamingue) | JobCCQc"}],["$","meta","13",{"name":"twitter:description","content":"Ce que l’on t’offre\n\nSalaire concurrentiel à partir de 29$ (et +) selon l’expérience;\n\nAssurances collectives;\n\nREER collectifs avec contribution de l’empl"}],["$","link","14",{"rel":"icon","href":"/icon.svg?f69bf06df7d0d84d","type":"image/svg+xml","sizes":"any"}],["$","$L17","15",{}]],"error":null,"digest":"$undefined"}
+14:"$f:metadata"
